@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="pt-BR"><head><title>Reservar moto - Link Digital</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"></head><body><header class="site"><div class="container"><a class="logo" href="index.html">LINK <span>DIGITAL</span></a><button class="menu-toggle" aria-label="Abrir menu">☰</button><nav class="main"><a href="index.html#catalogo-sec">Motocicletas</a><a href="index.html#como">Como funciona</a><a href="index.html#faq">Perguntas</a><a href="index.html#contato">Contato</a><a class="btn" href="login.html">Área administrativa</a></nav></div></header>
+<main class="block"><div class="container" style="max-width:640px"><h2>Reservar motocicleta</h2><p class="lead">Sua reserva fica pendente até a aprovação da locadora.</p>
+<form id="form-reserva" class="form-card">
+<div class="field"><label for="nome">Nome completo</label><input id="nome" name="nome" required></div>
+<div class="field"><label for="cpf">CPF</label><input id="cpf" name="cpf" inputmode="numeric" required></div>
+<div class="field"><label for="tel">Telefone</label><input id="tel" name="telefone" type="tel" required></div>
+<div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" required></div>
+<div class="field"><label for="moto">Motocicleta</label><select id="moto" name="moto_id" required></select></div>
+<div class="field"><label for="retirada">Data de retirada</label><input id="retirada" name="retirada" type="date" required></div>
+<div class="field"><label for="devolucao">Data de devolução</label><input id="devolucao" name="devolucao" type="date" required></div>
+<div class="field"><label for="tipo">Tipo de locação</label><select id="tipo" name="tipo"><option>Diária</option><option>Semanal</option><option>Mensal</option></select></div>
+<div class="field"><label for="obs">Observações</label><textarea id="obs" name="obs" rows="3"></textarea></div>
+<div class="summary" id="resumo" aria-live="polite"></div>
+<button class="btn" id="enviar" type="submit">Enviar reserva</button></form></div></main>
+<script src="js/database.js"></script><script src="js/reservas.js"></script><script>document.querySelector('.menu-toggle').onclick=()=>document.querySelector('nav.main').classList.toggle('open')</script></body></html>
